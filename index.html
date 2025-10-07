@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stone Paper Scissor Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container border">
+    <h1>Stone Paper Scissor</h1>
+
+    <div class="buttons">
+      <button class="choice-btn" onclick="play(randomNum(),1)">Stone</button>
+      <button class="choice-btn" onclick="play(randomNum(),2)">Paper</button>
+      <button class="choice-btn" onclick="play(randomNum(),3)">Scissor</button>
+    </div>
+
+    <div class="result-display">
+      <p id="computer-choice"></p>
+      <p id="result"></p>
+      <p id="win"></p>
+      <p id="loss"></p>
+      <p id="tie"></p>
+    </div>
+
+    <button class="reset-btn" onclick="
+      score.win=0;
+      score.loss=0;
+      score.tie=0;
+      document.querySelector('#win').innerText='Win : 0';
+      document.querySelector('#loss').innerText='Loss : 0';
+      document.querySelector('#tie').innerText='Tie : 0';
+      localStorage.setItem('score', JSON.stringify(score));
+    ">Reset</button>
+  </div>
+  <script src="script.js"></script>
+
+</body>
+</html>
+

@@ -19,7 +19,7 @@ You can play endlessly — your wins, losses, and ties are saved until you reset
 ## 🖼️ Preview  
 
 <p align="center">
-  <img src="https://via.placeholder.com/600x400?text=Stone+Paper+Scissor+Game+Preview" alt="Game Preview" width="70%" />
+  <img src="preview.jpg" alt="Game Preview" width="70%" />
 </p>
 
 > ✨ *Beautiful gradients, interactive buttons, and glowing effects make this a fun little game you’ll love to showcase!*

@@ -56,7 +56,7 @@ You can play endlessly — your wins, losses, and ties are saved until you reset
 Clone the repository and run locally:
 
 # 1️⃣ Clone the repository
-git clone https://github.com/SwapnilHadage/stone-paper-scissor.git
+git clone https://github.com/SwapnilHadage/StonePaperScissor-usingJs.git
 
 # 2️⃣ Navigate to the project folder
 cd stone-paper-scissor
